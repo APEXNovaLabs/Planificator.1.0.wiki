@@ -4,16 +4,16 @@ Bienvenue dans le wiki de **Planificator** - Plateforme de gestion de contrat et
 
 ## Table des matières
 
-- [[Accueil](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#accueil)](#accueil)
-- [[Installation](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#installation)](#installation)
-- [[Configuration](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#configuration)](#configuration)
-- [[Guide d'utilisation](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#guide-dutilisation)](#guide-dutilisation)
-- [[Structure du projet](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#structure-du-projet)](#structure-du-projet)
-- [[Base de données](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#base-de-donn%C3%A9es)](#base-de-données)
-- [[Développement](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#d%C3%A9veloppement)](#développement)
-- [[Contribution](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#contribution)](#contribution)
-- [[FAQ](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#faq)](#faq)
-- [[Support](https://claude.ai/chat/42d44744-3c2e-4875-b635-bc33b8b31464#support)](#support)
+- [Accueil(#accueil)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Guide d'utilisation](#guide-dutilisation)
+- [Structure du projet](#structure-du-projet)
+- [Base de données](#base-de-données)
+- [Développement](#développement)
+- [Contribution](#contribution)
+- [FAQ](#faq)
+- [Support](#support)
 
 ---
 
