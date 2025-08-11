@@ -4,7 +4,7 @@ Bienvenue dans le wiki de **Planificator** - Plateforme de gestion de contrat et
 
 ## Table des matières
 
-- [Accueil(#accueil)
+- [Accueil](#accueil)
 - [Installation](#installation)
 - [Configuration](#configuration)
 - [Guide d'utilisation](#guide-dutilisation)
